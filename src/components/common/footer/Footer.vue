@@ -46,6 +46,14 @@
           </div>
         </div>
       </div>
+      <div class="am-text-center am-padding-bottom">
+        <a
+          class="footer_navigation--link"
+          href="https://beian.miit.gov.cn/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >京ICP备2026093432号</a>
+      </div>
     </div>
   </div>
 </template>
